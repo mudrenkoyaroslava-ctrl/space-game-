@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orb Collector — міні-гра</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <h1>Orb Collector</h1>
+    <div class="top-row">
+      <div>Score: <span id="score">0</span></div>
+      <div>Lives: <span id="lives">3</span></div>
+      <div>Level: <span id="level">1</span></div>
+      <div>Highscore: <span id="highscore">0</span></div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Старт</button>
+      <button id="pauseBtn">Пауза</button>
+      <button id="restartBtn">Рестарт</button>
+      <label>Гучність <input id="volume" type="range" min="0" max="1" step="0.1" value="0.4"></label>
+    </div>
+
+    <p class="hint">Управління: стрілки або WASD. Збирай блакитні орби, уникай сірі астероїди. Збери «зірку» — отримаєш тимчасовий щит.</p>
+  </div>
+
+  <canvas id="gameCanvas" width="960" height="560"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div id="overlayContent">
+      <h2 id="overlayTitle">Готові?</h2>
+      <p id="overlayText">Натисни Старт</p>
+      <button id="overlayBtn">OK</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
